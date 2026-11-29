@@ -81,7 +81,7 @@ Workflow abuse, price manipulation, and trust boundary violations that scanners 
 <table align="center">
 <tr>
 <td align="center">
-https://github-readme-activity-graph-five-vert.vercel.app/graph?username=MalikHettige&theme=github-compact
+<img src="https://github-readme-activity-graph-five-vert.vercel.app/graph?username=MalikHettige&theme=github-compact" alt="GitHub activity graph" />
 </td>
 </tr>
 <tr>

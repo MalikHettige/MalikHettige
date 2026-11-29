@@ -96,7 +96,7 @@ Workflow abuse, price manipulation, and trust boundary violations that scanners 
 </tr>
 <tr>
 <td align="center">
-<img src="https://raw.githubusercontent.com/MalikHettige/MalikHettige/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" />
+<img src="https://raw.githubusercontent.com/MalikHettige/MalikHettige/output/github-contribution-grid-snake-dark.svg" alt="Contribution graph animation" width="100%" />
 </td>
 </tr>
 </table>

@@ -81,12 +81,17 @@ Workflow abuse, price manipulation, and trust boundary violations that scanners 
 <table align="center">
 <tr>
 <td align="center">
-<img src="https://github-readme-activity-graph-five-vert.vercel.app/graph?username=MalikHettige&theme=github-compact" alt="GitHub activity graph" />
+<img src="https://github-readme-stats-taupe-three-27.vercel.app/api?username=MalikHettige&show_icons=true&theme=tokyonight&include_all_commits=true" alt="GitHub stats" />
 </td>
 </tr>
 <tr>
 <td align="center">
 <img src="https://streak-stats.demolab.com/?user=MalikHettige&theme=tokyonight&hide_border=false" alt="GitHub streak stats" />
+</td>
+</tr>
+<tr>
+<td align="center">
+<img src="https://github-readme-activity-graph-five-vert.vercel.app/graph?username=MalikHettige&theme=github-compact" alt="GitHub activity graph" />
 </td>
 </tr>
 <tr>

@@ -137,15 +137,19 @@ Workflow abuse, price manipulation, and trust boundary violations that scanners 
 
 | Repo | Description | Stack |
 |---|---|:---:|
-| [**Bug-bounty-writeups**](https://github.com/MalikHettige/Bug-bounty-writeups) | Structured practice — mostly PortSwigger lab writeups across the three focus classes | Markdown |
+| [**Bug-bounty-writeups**](https://github.com/MalikHettige/Bug-bounty-writeups) | Structured practice — mostly PortSwigger lab writeups across the three focus classes, plus HTB writeups | Markdown |
 | [**Bug-bounty-reports**](https://github.com/MalikHettige/Bug-bounty-reports) | Real track record — live HackerOne VDP findings, disclosed report analysis, lessons from rejections | Markdown |
 | [**Research-notes**](https://github.com/MalikHettige/Research-notes) | Distilled knowledge — cheat sheets, concepts, and techniques organized by vulnerability class | Markdown |
-| [**CTF**](https://github.com/MalikHettige/CTF) | Capture The Flag challenges across several platforms, mostly Hacker101 | Markdown |
-| [**Scripts-and-tools**](https://github.com/MalikHettige/python-programming) | Python tooling for security automation and bug bounty workflows | Python |
-| [**My-Projects**](https://github.com/MalikHettige/projects) | Custom-built vulnerable apps for deliberate practice — multi-tenant SaaS with 6 distinct authz-flaw classes (IDOR, vertical/cross-tenant escalation, workflow-step skipping, GraphQL field authz) is the first; wallet/payments and OAuth-marketplace labs next | Node/TypeScript |
+| [**Projects**](https://github.com/MalikHettige/Projects) | Custom-built vulnerable apps for deliberate practice — multi-tenant SaaS with 6 distinct authz-flaw classes (IDOR, vertical/cross-tenant escalation, workflow-step skipping, GraphQL field authz) is the first; wallet/payments and OAuth-marketplace labs next | Node/TypeScript |
+| [**Scripts-tools**](https://github.com/MalikHettige/Scripts-tools) | Python tooling for security automation and bug bounty workflows | Python |
+| [**exploit-host**](https://github.com/MalikHettige/exploit-host) | Personal exploit-hosting setup used as the server for real-world program hunting and PortSwigger labs | Markdown |
 | [**desync-saml-orm-ssti-chain**](https://github.com/MalikHettige/desync-saml-orm-ssti-chain) | Multi-stage security research — HTTP Desync → Golden SAML → ORM → Blind SSTI | Security Research |
-| [**Smart-Contract-Security**](https://github.com/MalikHettige/Smart-Contract-Security) | Web3 security research — Solidity vulnerabilities, DeFi exploits, and smart contract auditing via Foundry, Ethernaut, and Damn Vulnerable DeFi | Security Research |
+| [**CTF**](https://github.com/MalikHettige/CTF) | Capture The Flag challenges across several platforms, mostly Hacker101 | Markdown |
+| [**Smart-Contract-Security**](https://github.com/MalikHettige/Smart-Contract-Security) | Web3 security research — Solidity vulnerabilities, DeFi exploits, and smart contract auditing via Foundry, Ethernaut, and Damn Vulnerable DeFi | Solidity |
+| [**wazuh-detection-lab**](https://github.com/MalikHettige/wazuh-detection-lab) | Free Wazuh SIEM home lab — attack simulation, detection rules, and investigation reports | Shell |
+| [**vocab-trainer**](https://github.com/MalikHettige/vocab-trainer) | Simple vocabulary trainer for cybersecurity and technical terms | JavaScript |
 | [**SVG-Picker**](https://github.com/MalikHettige/practice-extension) | First browser extension: hover-pick inline SVGs, resolve sprites and styles, and preview, download or copy them | JavaScript |
+| [**MalikHettige.github.io**](https://github.com/MalikHettige/MalikHettige.github.io) | Personal portfolio and security research log | HTML |
 
 <br>
 
